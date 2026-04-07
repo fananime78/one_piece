@@ -1,0 +1,88 @@
+body {
+	background-image: url("fond.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+    color: white;
+    justify-items: center;
+}
+h1 {
+	color: rgb(0, 213, 255);
+}
+h2 {
+	font-variant: small-caps;
+	color: yellow;
+}
+strong {
+	color:red;
+}
+
+.hey {
+	text-decoration: none;
+    color: white;
+}
+
+.affiche {
+	margin-left: 25px;
+	margin-top: 25px;
+	border-radius: 30px;
+	width: 300px;
+	float: left;
+	filter: drop-shadow(8px 8px 10px rgb(0, 0, 0));
+}
+
+.title {
+	width: 300px;
+	margin-left: 250px;
+	margin-top: 10px;
+}
+
+.all {
+	width: 100%;
+	background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border-radius: 20px;
+	border:1px solid rgba(255, 255, 255, 0.18);
+	box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+	left: 0;
+	top: 0;
+	right: 0;
+}
+
+.elements {
+	margin: 10px;
+    width: 700px;
+	margin-right: 100px;
+    background-color: rgba(255, 255, 255, 0.525);
+    border-radius: 20px;
+	float: right;
+	filter: drop-shadow(8px 8px 10px rgb(0, 0, 0));
+	text-align: center;
+}
+
+.vid {
+	margin-left: 100px;
+	margin-top: 400px;
+	text-align: center;
+	background-color: rgba(255, 255, 255, 0.525);
+	filter: drop-shadow(8px 8px 10px rgb(0, 0, 0));
+	border-radius: 20px;
+	width: 1000px;
+}
+
+footer{
+	background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border-radius: 5px;
+	height: 30px;
+	width: 100%;
+	float: left;
+	border:1px solid rgba(255, 255, 255, 0.18);
+	box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+footer h5{
+	margin-top: 5px;
+}
